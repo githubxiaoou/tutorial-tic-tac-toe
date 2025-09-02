@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/static/css/main.2cb9a270.css",
-    "main.js": "/static/js/main.0f371d35.js",
-    "index.html": "/index.html",
-    "main.2cb9a270.css.map": "/static/css/main.2cb9a270.css.map",
-    "main.0f371d35.js.map": "/static/js/main.0f371d35.js.map"
+    "main.css": "/tutorial-tic-tac-toe/static/css/main.2cb9a270.css",
+    "main.js": "/tutorial-tic-tac-toe/static/js/main.0f371d35.js",
+    "index.html": "/tutorial-tic-tac-toe/index.html",
+    "main.2cb9a270.css.map": "/tutorial-tic-tac-toe/static/css/main.2cb9a270.css.map",
+    "main.0f371d35.js.map": "/tutorial-tic-tac-toe/static/js/main.0f371d35.js.map"
   },
   "entrypoints": [
     "static/css/main.2cb9a270.css",
